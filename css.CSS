@@ -1,0 +1,112 @@
+
+        @font-face {
+    font-family: '빛의 계승'; 
+    src: url('./fonts/my-font-file.woff2') format('woff2'), 
+         url('./fonts/my-font-file.woff') format('woff'),
+         url('./HeirofLightBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+    @font-face {
+    font-family: '프리텐다드'; 
+    src: url('./Pretendard-SemiBold.woff') format('woff2'),
+         url('./Pretendard-SemiBold.woff') format('woff'),
+         url('./Pretendard-SemiBold.woff') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body{
+    background-image: url('back4.jpg');
+    background-size: cover;
+    
+}
+     h1{
+            font-family: '빛의 계승';
+            text-align: center;
+            font-size: 80px;
+            color:#1b3022;
+            margin: 15px
+            
+        }
+    h3{
+            font-family: '빛의 계승';
+            text-align: center;
+            font-size: 30px;
+            color:#1b3022;
+            border:#1b3022 6px double;
+            padding: 21px;
+        }
+
+    p{
+            font-family: '프리텐다드';
+            text-align: center;
+            display: block;
+            font-size: 20px;
+            line-height: 1.8;
+            margin: 5px;
+            color:#2D1B0E; 
+        }
+    .z{
+        max-width:60ch;
+        word-break: keep-all;
+    }
+    .bold{
+        font-family: '빛의 계승';
+        color:#355E3B;
+        font-size: 20px;
+    }
+    a{
+        font-family: '빛의 계승';
+        text-decoration: none;
+        text-align: center;
+        padding: 15px;
+        font-size: 20px;
+    }
+    .custom-tooltip {
+    position: relative;
+    text-decoration: none;
+    color:#2D1B0E;
+    font-weight: bold;
+}
+
+
+.custom-tooltip::after {
+    content: attr(data-tooltip); 
+    position: absolute;
+    bottom: 120%; 
+    left: 50%;
+    transform: translateX(-50%);
+
+    
+  
+    background-color: #1b3022;
+    color: #e4d5b7;          
+    padding: 8px 12px;
+    border-radius: 4px;      
+    font-size: 20px;          
+    white-space: nowrap;     
+    
+    
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s; 
+}
+
+
+.custom-tooltip:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+#grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+     
+   
+}
+#article{
+    display: grid;
+    place-items: center;
+}
+

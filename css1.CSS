@@ -1,0 +1,64 @@
+
+    @font-face {
+    font-family: '빛의 계승'; 
+    src: url('./fonts/my-font-file.woff2') format('woff2'), 
+         url('./fonts/my-font-file.woff') format('woff'),
+         url('./HeirofLightBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: '프리텐다드'; 
+    src: url('./Pretendard-SemiBold.woff') format('woff2'),
+         url('./Pretendard-SemiBold.woff') format('woff'),
+         url('./Pretendard-SemiBold.woff') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+body{
+    background-image: url('back5.jpg');
+    background-size: cover;
+}
+ p{
+            font-family: '프리텐다드';
+            display: block;
+            font-size: 20px;
+            line-height: 1.8;
+            margin: 5px;
+            color:#2D1B0E; 
+            text-align: left;
+            padding: 9px;
+        }
+.z{
+        max-width:90ch;
+        word-break: keep-all;
+    }
+    .bold{
+        font-family: '빛의 계승';
+        color:#355E3B;
+        font-size: 20px;
+    }
+    a{
+        font-family: '빛의 계승';
+        text-decoration: none;
+        text-align: center;
+        padding: 15px;
+        font-size: 20px;
+    }
+h2{
+            font-family: '빛의 계승';
+            font-size: 80px;
+            color:#1b3022;
+            margin: 15px;
+            
+        }
+        a{
+            color:#e4d5b7 ;
+            background-color: #1b3022;
+            margin: 10px;
+        }
+   #grid{
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    padding: 20px;
+   }
